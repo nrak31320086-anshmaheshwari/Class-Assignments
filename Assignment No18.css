@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #ffffff;
+    color: #222222;
+    line-height: 1.5;
+}
+
+/* Header & Footer */
+header {
+    background-color: #182383;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+header h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #182383;
+    color: #ffffff;
+    text-align: center;
+    padding: 12px 10px;
+    font-size: 13px;
+    font-family: Arial, sans-serif;
+    margin-top: 25px;
+}
+
+/* Main Content Container */
+.container {
+    width: 90%;
+    max-width: 550px;
+    margin: 25px auto;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+caption {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #333333;
+}
+
+th, td {
+    border: 1px solid #b5b5b5;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #eef0f8;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Form & Fieldset Styling */
+fieldset {
+    border: 1px solid #a0a0a0;
+    padding: 12px 15px 18px 15px;
+}
+
+legend {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 0 5px;
+    color: #333333;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #333333;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 240px;
+    padding: 4px 6px;
+    border: 1px solid #8c8c8c;
+    font-family: Arial, sans-serif;
+}
+
+select {
+    padding: 3px 6px;
+    border: 1px solid #8c8c8c;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+textarea {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #8c8c8c;
+    font-family: Arial, sans-serif;
+    resize: vertical;
+}
+
+button {
+    margin-top: 6px;
+    padding: 5px 12px;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    background-color: #f0f0f0;
+    border: 1px solid #8c8c8c;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e2e2e2;
+}
